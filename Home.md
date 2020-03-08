@@ -2,7 +2,7 @@
 
 Here you can find everything you need to use this little but powerfull macro:
 
-1. ## Usage.
+## 1. Usage.
  - [Scripter](wiki/Scripter)
    - [Key Scripts](wiki/Key-Scripts)
    - [Persistent Scripts](wiki/Persistent-Scripts)
@@ -11,7 +11,7 @@ Here you can find everything you need to use this little but powerfull macro:
    - Points and Areas
    - Variables
    - Functions
-2. ## Data Structures and Types
+## 2. Data Structures and Types
  - Types
  - Data Structures
    - Point
@@ -19,7 +19,7 @@ Here you can find everything you need to use this little but powerfull macro:
    - Bitmap
    - Pattern
    - Variable
-3. ## Basic Functions
+## 3. Basic Functions
  - Lua 5.1
    - Lua documentation
  - IceBeam
