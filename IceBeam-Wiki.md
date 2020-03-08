@@ -3,9 +3,9 @@
 Here you can find everything you need to use this little but powerfull macro:
 
 ## 1. Usage.
- - [Scripter](wiki/Scripter)
-   - [Key Scripts](wiki/Key-Scripts)
-   - [Persistent Scripts](wiki/Persistent-Scripts)
+ - [Scripter](wiki/1.1-Scripter)
+   - [Key Scripts](wiki/1.1.1-Key-Scripts)
+   - [Persistent Scripts](wiki/1.1.2-Persistent-Scripts)
  - Settings
    - Patterns
    - Points and Areas
