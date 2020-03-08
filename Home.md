@@ -1,1 +1,44 @@
-Welcome to the IceBeam wiki!
+# Welcome to the IceBeam wiki!
+
+Here you can find everything you need to use this little but powerful macro:
+
+## 1. Usage.
+ - [Scripter](1.1-Scripter)
+   - [Key Scripts](1.1.1-Key-Scripts)
+   - [Persistent Scripts](1.1.2-Persistent-Scripts)
+ - [Settings](1.2-Settings)
+   - [Patterns](1.2.1-Patterns)
+   - [Points and Areas](1.2.2-Points-And-Areas)
+   - [Variables](1.2.3-Variables)
+   - [Functions](1.2.4-Functions)
+ - [Console](1.3-Console)
+## 2. Data Structures and Types
+ - [Types](2.1-Types)
+ - [Data Structures](2.2-Data-Structures)
+   - [struct:Point]()
+   - [struct:Rectangle]()
+   - [struct:Bitmap]()
+   - [class:Pattern](2.2.4-Pattern-Class)
+## 3. Basic Functions
+ - [Lua 5.1]()
+ - [IceBeam](3.2-IceBeam)
+   - [log(string)](3.2.1-Log-Function)
+   - [clear()](3.2.2-Clear-Function)
+   - [getcursor()](3.2.3-GetCursor-Function)
+ - [IceBeam](3.3-IceCore)
+   - [lclick(point)](3.3.1-LClick-Function)
+   - [rclick(point)](3.3.2-RClick-Function)
+   - [ldrag(point,point)](3.3.3-LDrag-Function)
+   - [rdrag(point,point)](3.3.4-RDrag-Function)
+   - [sendkeyboard(string)](3.3.5-SendKeyboard-Function)
+   - [write(string)](3.3.6-Write-Function)
+   - [screenshot(rectangle)](3.3.7-Screenshot-Function)
+   - [findimage(bitmap,bitmap)](3.3.8-FindImage-Function)
+   - [findimages(bitmap,bitmap)](3.3.9-FindImages-Function)
+   - [findimageonarea(bitmap,rectangle)](3.3.10-FindImageOnArea-Function)
+   - [findimagesonarea(bitmap,rectangle)](3.3.11-FindImagesOnArea-Function)
+   - [findpattern(pattern,bitmap)](3.3.12-FindPattern-Function)
+   - [findpatterns(pattern,bitmap)](3.3.13-FindPatterns-Function)
+   - [findpatternonarea(pattern,rectangle)](3.3.14-FindPatternOnArea-Function)
+   - [findpatternsonarea(pattern,rectangle)](3.3.15-FindPatternsOnArea-Function)
+   - [random(int,int)](3.3.16-Random-Function)
