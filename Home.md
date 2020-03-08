@@ -4,8 +4,8 @@ Here you can find everything you need to use this little but powerfull macro:
 
 1. Usage.
  - [Scripter](wiki/Scripter)
-   - [Scripter](wiki/Scripter)
-   - [Persistent Scripts] (wiki/Scripter)
+   - [Key Scripts](wiki/KeyScripts)
+   - [Persistent Scripts](wiki/PersistentScripts)
  - Settings
    - Patterns
    - Points and Areas
