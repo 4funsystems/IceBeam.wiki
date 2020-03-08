@@ -15,12 +15,12 @@ Here you can find everything you need to use this little but powerful macro:
 ## 2. Data Structures and Types
  - [Types](2.1-Types)
  - [Data Structures](2.2-Data-Structures)
-   - [struct:Point]()
-   - [struct:Rectangle]()
-   - [struct:Bitmap]()
-   - [class:Pattern](2.2.4-Pattern-Class)
+   - [struct:Point](https://docs.microsoft.com/en-us/dotnet/api/system.drawing.point?view=netframework-4.8)
+   - [struct:Rectangle](https://docs.microsoft.com/en-us/dotnet/api/system.drawing.rectangle?view=netframework-4.8)
+   - [object:Bitmap](https://docs.microsoft.com/en-us/dotnet/api/system.drawing.bitmap?view=netframework-4.8)
+   - [object:Pattern](2.2.4-Pattern-Object)
 ## 3. Basic Functions
- - [Lua 5.1]()
+ - [Lua 5.1](https://www.lua.org/manual/5.1/)
  - [IceBeam](3.2-IceBeam)
    - [log(string)](3.2.1-Log-Function)
    - [clear()](3.2.2-Clear-Function)
