@@ -21,7 +21,6 @@ Here you can find everything you need to use this little but powerfull macro:
    - Variable
 ## 3. Basic Functions
  - Lua 5.1
-   - Lua documentation
  - IceBeam
    - debug(string)  
    - clear()
