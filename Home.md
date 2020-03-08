@@ -3,7 +3,7 @@ Welcome to the IceBeam wiki!
 Here you can find everything you need to use this little but powerfull macro:
 
 1. Usage.
- - Scripter
+ - [Scripter](wiki/Scripter.md)
    - Key Scripts
    - Persistent Scripts
  - Settings
