@@ -3,9 +3,9 @@ Welcome to the IceBeam wiki!
 Here you can find everything you need to use this little but powerfull macro:
 
 1. Usage.
- - [Scripter](wiki/Scripter.md)
-   - Key Scripts
-   - Persistent Scripts
+ - [Scripter](wiki/Scripter)
+   - [Key Scripts] (wiki/Key-Scripts)
+   - [Persistent Scripts] (wiki/Persistent-Scripts)
  - Settings
    - Patterns
    - Points and Areas
