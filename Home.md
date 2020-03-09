@@ -8,7 +8,7 @@ Here you can find everything you need to use this little but powerful macro:
    - [Persistent Scripts](1.1.2-Persistent-Scripts)
  - [Settings](1.2-Settings)
    - [Patterns](1.2.1-Patterns)
-   - [Points and Areas](1.2.2-Points-And-Areas)
+   - [Points and Rectangles](1.2.2-Points-And-Rectangles)
    - [Variables](1.2.3-Variables)
    - [Functions](1.2.4-Functions)
  - [Console](1.3-Console)
