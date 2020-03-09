@@ -42,3 +42,5 @@ Here you can find everything you need to use this little but powerful macro:
    - [findpatternonarea(pattern,rectangle)](3.3.14-FindPatternOnArea-Function)
    - [findpatternsonarea(pattern,rectangle)](3.3.15-FindPatternsOnArea-Function)
    - [random(int,int)](3.3.16-Random-Function)
+   - [saveimage(bitmap,string)](3.3.17-SaveImage-Function)
+   - [wait(int,int)](3.3.18-Wait-Function)
