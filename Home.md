@@ -34,6 +34,7 @@ Here you can find everything you need to use this little but powerful macro:
    - [rclick(point)](3.3.2-RClick-Function)
    - [ldrag(point,point)](3.3.3-LDrag-Function)
    - [rdrag(point,point)](3.3.4-RDrag-Function)
+   - [setcursor(point)](3.3.5-SetCursor-Function)
    - [sendkeyboard(string)](3.3.5-SendKeyboard-Function)
    - [write(string)](3.3.6-Write-Function)
    - [screenshot(rectangle)](3.3.7-Screenshot-Function)
