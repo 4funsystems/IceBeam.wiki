@@ -25,7 +25,7 @@ Here you can find everything you need to use this little but powerful macro:
    - [log(string)](3.2.1-Log-Function)
    - [clear()](3.2.2-Clear-Function)
    - [getcursor()](3.2.3-GetCursor-Function)
- - [IceBeam](3.3-IceCore)
+ - [IceCore](3.3-IceCore)
    - [lclick(point)](3.3.1-LClick-Function)
    - [rclick(point)](3.3.2-RClick-Function)
    - [ldrag(point,point)](3.3.3-LDrag-Function)
